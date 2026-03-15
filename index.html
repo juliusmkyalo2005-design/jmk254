@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>KenyaConnect</title>
+<style>
+body{ font-family:Arial; text-align:center; background:#f2f2f2; }
+.box{ background:white; margin:20px; padding:20px; border-radius:10px; }
+button{ padding:10px; background:#ff4d6d; color:white; border:none; border-radius:5px; }
+input{ padding:8px; margin:5px; }
+</style>
+</head>
+<body>
+
+<h1>KenyaConnect ❤️</h1>
+
+<div id="module1" class="box"></div>
+<div id="module2" class="box"></div>
+<div id="module3" class="box"></div>
+<!-- add more module divs as you go -->
+
+<script>
+// This is where each module's JS will go later
+</script>
+
+</body>
+</html>document.getElementById("module1").innerHTML = `
+<h2>Create Account</h2>
+<input type="text" placeholder="Name"><br>
+<input type="text" placeholder="Age"><br>
+<input type="text" placeholder="City"><br>
+<button onclick="createAccount()">Create Account</button>
+<p id="msg"></p>
+`;
+
+function createAccount(){
+  document.getElementById("msg").innerHTML = "Account Created!";
+}document.getElementById("module3").innerHTML = `
+<h2>VIP Payment</h2>
+<p>Bank: KCB Bank</p>
+<p>Account Number: 1333789521</p>
+<p>Business Number: 522533</p>
+<p>Send payment then enter transaction code.</p>
+<input type="text" placeholder="Transaction Code">
+<button>Submit Payment</button>
+`;
